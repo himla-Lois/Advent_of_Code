@@ -4,6 +4,7 @@
 # input: you get a list of ID number
 # return the product of the 3 most common numbers
 
+#exhange max to min to answer most common least common
 
 import math
 
